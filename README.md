@@ -44,7 +44,7 @@ agent tooling, web software, and small systems that solve real, boring problems 
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=pickysaja99&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&cache_seconds=1800" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=pickysaja99&hide_border=true&background=0D1117&stroke=21262D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=484F58&sideNums=C9D1D9&currStreakNum=F0F6FC" alt="Streak" />
+  <img height="165" src="https://streak-stats.demolab.com?user=pickysaja99&hide_border=true&background=0D1117&stroke=21262D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=484F58&sideNums=C9D1D9&currStreakNum=F0F6FC" alt="Streak" />
 </p>
 
 <p>
