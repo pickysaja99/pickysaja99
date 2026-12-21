@@ -1,11 +1,12 @@
-# Hi, I'm Picky
+<p>
+  <img src="./banner.svg" alt="Picky — Information Systems, AI systems and software" width="100%" />
+</p>
+
+## Hi, I'm Picky
 
 Information Systems undergraduate in Semarang, Indonesia. I build with AI —
 agent tooling, web software, and small systems that solve real, boring problems well.
 
-<p>
-  <img src="./banner.svg" alt="Picky — Information Systems, AI systems and software" width="100%" />
-</p>
 
 ---
 
